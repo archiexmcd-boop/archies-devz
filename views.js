@@ -1,6 +1,3 @@
-// Cloudflare Pages Function: GET /api/views  -> { views }
-//                            POST /api/views -> adds 1, returns { views }
-// Needs a KV namespace bound to this Pages project with the variable name VIEWS.
 export async function onRequest({ request, env }) {
   const headers = { 'content-type': 'application/json', 'cache-control': 'no-store' };
   if (!env.VIEWS) {
