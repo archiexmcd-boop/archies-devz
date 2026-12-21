@@ -86,7 +86,7 @@
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: $('title').textContent, artist: USERNAME, album: USERNAME,
-      artwork: [{ src: '/assets/cover.png', sizes: '474x474', type: 'image/png' }]
+      artwork: [{ src: 'cover.png', sizes: '474x474', type: 'image/png' }]
     });
     navigator.mediaSession.setActionHandler('play', () => audio.play());
     navigator.mediaSession.setActionHandler('pause', () => audio.pause());
